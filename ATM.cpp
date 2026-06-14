@@ -81,7 +81,7 @@ int main() {
                                 else 
                                 {
                                 cout << "Sus fondos son insuficietes para esta accion." << endl;
-                                cout<< "--------------------------"
+                                cout<< "--------------------------"<<endl;
                                 }
                                 break;
 
@@ -99,7 +99,7 @@ int main() {
                                                 break;
                                         case 2:
                                                 cout << "Operacion cancelada"<<endl;
-                                                cout << "----------------------------"
+                                                cout << "----------------------------"<<endl;
                                                 sis = -1;
                                                 break; 
                                     } break;
